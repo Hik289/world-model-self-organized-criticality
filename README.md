@@ -33,12 +33,12 @@ This repository studies heavy-tailed memory usage in long-horizon language agent
 ## Paper Figures
 
 <p align="center">
-  <img src="assets/figures/figure1_ctmc_agent_loop.png" alt="Core–Tail Memory Controller agent loop" width="100%">
+  <img src="assets/figures/figure1_ctmc_agent_loop.svg" alt="Core–Tail Memory Controller agent loop" width="100%">
 </p>
 
 **Figure 1. CTMC agent loop.** Retrieve and rank candidates from structured memory, allocate context between individual core records and a summarized tail, and serialize the context for a frozen LLM. Next-state predictions are evaluated before the new transition is written back to memory. The loop records state-prediction error, retrieval counts, and API prompt tokens.
 
-[Download Figure 1](assets/figures/figure1_ctmc_agent_loop.png)
+[Figure 1: selectable-text PDF](assets/figures/figure1_ctmc_agent_loop.pdf) · [SVG](assets/figures/figure1_ctmc_agent_loop.svg)
 
 <p align="center">
   <img src="assets/figures/figure2_ctmc_memory_audit.png" alt="Memory audit and CTMC allocation pipeline" width="100%">

@@ -1,0 +1,1156 @@
+{
+  "width": 1882,
+  "height": 836,
+  "coordinate_system": "top-left pixel coordinates",
+  "items": [
+    {
+      "id": "ocr_00",
+      "text": "State + action",
+      "bbox": [
+        71.1,
+        38,
+        238,
+        66
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_01",
+      "text": "context",
+      "bbox": [
+        106.5,
+        67.8,
+        202.6,
+        93.4
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_02",
+      "text": "Memory retriever",
+      "bbox": [
+        396.6,
+        106.5,
+        618.2,
+        139.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        96
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_03",
+      "text": "Retrieve & rank",
+      "bbox": [
+        426.7,
+        142,
+        582.7,
+        164
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        72
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_04",
+      "text": "Structured memory W_t",
+      "bbox": [
+        37.9,
+        230.2,
+        287.7,
+        263.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1,
+      "latex": "Structured memory $\\mathcal{W}_t$"
+    },
+    {
+      "id": "ocr_05",
+      "text": "State-aware top-k",
+      "bbox": [
+        407.6,
+        379.8,
+        593.6,
+        407.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        80
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_06",
+      "text": "• State representations",
+      "bbox": [
+        48.9,
+        513.1,
+        232.8,
+        537.7
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        72
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_07",
+      "text": "• Action records",
+      "bbox": [
+        46.5,
+        538,
+        180.5,
+        557.3
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        16,
+        16,
+        80
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_08",
+      "text": "• Transition tuples",
+      "bbox": [
+        46.2,
+        560.1,
+        194.6,
+        582.8
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_09",
+      "text": "• Metadata (timestamps, ...)",
+      "bbox": [
+        48.9,
+        582.5,
+        262.9,
+        607.4
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_10",
+      "text": "Memory writer",
+      "bbox": [
+        273.5,
+        696.3,
+        418.6,
+        724.4
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        24
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_11",
+      "text": "Write transition to W_t",
+      "bbox": [
+        273.5,
+        724,
+        459.6,
+        751.3
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1,
+      "latex": "Write transition to $\\mathcal{W}_t$"
+    },
+    {
+      "id": "ocr_12",
+      "text": "(update memory)",
+      "bbox": [
+        290,
+        748.6,
+        443.1,
+        770.4
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        48
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_13",
+      "text": "CTMC memory controller",
+      "bbox": [
+        738.6,
+        54.6,
+        1151.6,
+        90.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        32,
+        120
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_14",
+      "text": "Core–tail allocation",
+      "bbox": [
+        760.5,
+        109,
+        993,
+        134
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_15",
+      "text": "Serialize prompt",
+      "bbox": [
+        1112.8,
+        107.5,
+        1310.7,
+        138.7
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        88
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_16",
+      "text": "Core + tail context C_t",
+      "bbox": [
+        1121.5,
+        139,
+        1304.8,
+        167
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        72
+      ],
+      "ocr_confidence": 1,
+      "latex": "Core + tail context $C_t$"
+    },
+    {
+      "id": "ocr_17",
+      "text": "Compact core",
+      "bbox": [
+        729.6,
+        157.9,
+        856.8,
+        184.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        88
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_18",
+      "text": "(ranked hints)",
+      "bbox": [
+        738.6,
+        185.8,
+        853.5,
+        205
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        80
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_19",
+      "text": "Summarized tail",
+      "bbox": [
+        905.4,
+        161,
+        1044.9,
+        180.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_20",
+      "text": "(compressed)",
+      "bbox": [
+        918.6,
+        185.6,
+        1031.6,
+        209.5
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_21",
+      "text": "Core hints",
+      "bbox": [
+        1135.2,
+        194,
+        1228.2,
+        210.4
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        96
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_22",
+      "text": "(from W_core)",
+      "bbox": [
+        1132.5,
+        215.8,
+        1247.4,
+        243.2
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        88
+      ],
+      "ocr_confidence": 1,
+      "latex": "(from $\\mathcal{W}_{core}$)"
+    },
+    {
+      "id": "ocr_23",
+      "text": "W = W_core ∪ W_tail",
+      "bbox": [
+        770.9,
+        321.9,
+        977,
+        354.8
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1,
+      "latex": "$\\mathcal{W}=\\mathcal{W}_{core}\\cup\\mathcal{W}_{tail}$"
+    },
+    {
+      "id": "ocr_24",
+      "text": "Allocation exponent τ",
+      "bbox": [
+        702.7,
+        371.1,
+        870.1,
+        394.8
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1,
+      "latex": "Allocation exponent $\\tau$"
+    },
+    {
+      "id": "ocr_25",
+      "text": "Tail summary",
+      "bbox": [
+        1134.8,
+        316.8,
+        1264.2,
+        341
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        56
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_26",
+      "text": "(from W_tail)",
+      "bbox": [
+        1146,
+        343.4,
+        1258.5,
+        369.6
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        24
+      ],
+      "ocr_confidence": 1,
+      "latex": "(from $\\mathcal{W}_{tail}$)"
+    },
+    {
+      "id": "ocr_27",
+      "text": "ω_t(r;τ) ∝ r^(−τ)",
+      "bbox": [
+        907.6,
+        395.4,
+        1043,
+        427
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1,
+      "latex": "$\\omega_t(r;\\tau)\\propto r^{-\\tau}$"
+    },
+    {
+      "id": "ocr_28",
+      "text": "Next-state prediction (readout before memory update)",
+      "bbox": [
+        752.3,
+        475,
+        1203.6,
+        497.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        8,
+        24,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_29",
+      "text": "Next-state predictor",
+      "bbox": [
+        719.4,
+        521.8,
+        905.4,
+        546.4
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        104
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_30",
+      "text": "Predict ŝ_(t+1)",
+      "bbox": [
+        744,
+        551.9,
+        853.5,
+        576.5
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        88
+      ],
+      "ocr_confidence": 1,
+      "latex": "Predict $\\hat{s}_{t+1}$"
+    },
+    {
+      "id": "ocr_31",
+      "text": "Prediction evaluator",
+      "bbox": [
+        982,
+        519,
+        1157.1,
+        538.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_32",
+      "text": "Prediction error",
+      "bbox": [
+        1006.7,
+        601,
+        1132.5,
+        620.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        160,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_33",
+      "text": "Transition extractor",
+      "bbox": [
+        610,
+        693.9,
+        796,
+        713.1
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        32
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_34",
+      "text": "Extract transition tuple",
+      "bbox": [
+        610,
+        721,
+        801.5,
+        740.4
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        56
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_35",
+      "text": "(s_t, a_t, s_(t+1))",
+      "bbox": [
+        623.7,
+        745.8,
+        752.3,
+        776
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        40
+      ],
+      "ocr_confidence": 1,
+      "latex": "$(s_t,a_t,s_{t+1})$"
+    },
+    {
+      "id": "ocr_36",
+      "text": "Logged per API call",
+      "bbox": [
+        878.1,
+        674.8,
+        1044.9,
+        697
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        16,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_37",
+      "text": "Prediction error",
+      "bbox": [
+        943.6,
+        714.9,
+        1056,
+        735.9
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        40
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_38",
+      "text": "Retrieval counts",
+      "bbox": [
+        1132.5,
+        718.5,
+        1250.1,
+        735
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        40
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_39",
+      "text": "# records",
+      "bbox": [
+        1135.2,
+        740,
+        1206.3,
+        757
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_40",
+      "text": "Update memory · next step",
+      "bbox": [
+        891.8,
+        795,
+        1173.5,
+        822.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        8,
+        120,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_41",
+      "text": "Frozen LLM",
+      "bbox": [
+        1397.8,
+        114.7,
+        1537.3,
+        139.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        56
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_42",
+      "text": "Agent interaction",
+      "bbox": [
+        1384.1,
+        147.5,
+        1551,
+        172.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_43",
+      "text": "Environment",
+      "bbox": [
+        1696,
+        125.7,
+        1851.9,
+        150.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_44",
+      "text": "Action a_t",
+      "bbox": [
+        1583.6,
+        177.7,
+        1669,
+        195.6
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1,
+      "latex": "Action $a_t$"
+    },
+    {
+      "id": "ocr_45",
+      "text": "Observation",
+      "bbox": [
+        1578.4,
+        300.5,
+        1679.6,
+        316.9
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_46",
+      "text": "o_(t+1)",
+      "bbox": [
+        1605.7,
+        325.1,
+        1652.2,
+        344.2
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1,
+      "latex": "$o_{t+1}$"
+    },
+    {
+      "id": "ocr_47",
+      "text": "Observed next state",
+      "bbox": [
+        1250.1,
+        524.5,
+        1433.4,
+        544
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_48",
+      "text": "s_(t+1)",
+      "bbox": [
+        1315.8,
+        551.9,
+        1362.3,
+        571
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1,
+      "latex": "$s_{t+1}$"
+    },
+    {
+      "id": "ocr_49",
+      "text": "State extractor",
+      "bbox": [
+        1586.6,
+        510.9,
+        1726.1,
+        533
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_50",
+      "text": "Extract next state",
+      "bbox": [
+        1597.1,
+        538,
+        1737.4,
+        560.6
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        56
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_51",
+      "text": "s_(t+1)",
+      "bbox": [
+        1638.5,
+        565.5,
+        1685,
+        587.4
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        8
+      ],
+      "ocr_confidence": 1,
+      "latex": "$s_{t+1}$"
+    },
+    {
+      "id": "ocr_52",
+      "text": "Token profiler",
+      "bbox": [
+        1332.1,
+        715.3,
+        1438.9,
+        735.4
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        48
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_53",
+      "text": "API prompt tokens",
+      "bbox": [
+        1329.4,
+        740,
+        1460.7,
+        760
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_54",
+      "text": "Agent interaction",
+      "bbox": [
+        1668.6,
+        696.7,
+        1816.3,
+        721.3
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_55",
+      "text": "Prediction readout",
+      "bbox": [
+        1674.1,
+        732,
+        1827.3,
+        751.3
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        56
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "ocr_56",
+      "text": "Memory update",
+      "bbox": [
+        1671.1,
+        766.5,
+        1805.6,
+        792.7
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        64
+      ],
+      "ocr_confidence": 1
+    },
+    {
+      "id": "math_state_action",
+      "text": "s_t, a_t",
+      "bbox": [
+        136,
+        115,
+        198,
+        141
+      ],
+      "font_style": "math italic",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        50
+      ],
+      "manual": true,
+      "latex": "$s_t,a_t$"
+    },
+    {
+      "id": "rank_1",
+      "text": "1",
+      "bbox": [
+        536,
+        193,
+        552,
+        217
+      ],
+      "font_style": "regular sans",
+      "representative_rgb_quantized": [
+        255,
+        255,
+        255
+      ],
+      "manual": true
+    },
+    {
+      "id": "rank_2",
+      "text": "2",
+      "bbox": [
+        535,
+        241,
+        552,
+        265
+      ],
+      "font_style": "regular sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "manual": true
+    },
+    {
+      "id": "rank_3",
+      "text": "3",
+      "bbox": [
+        535,
+        288,
+        552,
+        312
+      ],
+      "font_style": "regular sans",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "manual": true
+    },
+    {
+      "id": "retriever_ellipsis",
+      "text": "⋮",
+      "bbox": [
+        572,
+        331,
+        586,
+        364
+      ],
+      "font_style": "vertical ellipsis",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "manual": true
+    },
+    {
+      "id": "core_ellipsis",
+      "text": "…",
+      "bbox": [
+        836,
+        232,
+        861,
+        248
+      ],
+      "font_style": "horizontal ellipsis",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "manual": true
+    },
+    {
+      "id": "serialized_core_ellipsis",
+      "text": "…",
+      "bbox": [
+        1250,
+        260,
+        1276,
+        279
+      ],
+      "font_style": "horizontal ellipsis",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "manual": true
+    },
+    {
+      "id": "prediction_error_math",
+      "text": "E_t",
+      "bbox": [
+        1056,
+        625,
+        1083,
+        648
+      ],
+      "font_style": "math italic",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "manual": true,
+      "latex": "$E_t$"
+    },
+    {
+      "id": "logged_error_math",
+      "text": "E_t",
+      "bbox": [
+        980,
+        739,
+        1004,
+        761
+      ],
+      "font_style": "math italic",
+      "representative_rgb_quantized": [
+        0,
+        0,
+        0
+      ],
+      "manual": true,
+      "latex": "$E_t$"
+    }
+  ],
+  "notes": [
+    "Math uses script/calligraphic W, not plain sans W.",
+    "Correct literal expression omega_t(r;tau) proportional to r raised to minus tau.",
+    "Document icons contain short horizontal strokes; preserve them as artwork, not text.",
+    "Brain icon/snowflake/padlock/scales/graph nodes are artwork and must remain untouched.",
+    "OCR bounds are text-line bounds, not safe full rectangular paint-over regions; use glyph masks/inpainting.",
+    "Font is visually a condensed sans (Arial Narrow or similar); equations are math italic/serif.",
+    "Bold map and color modes are estimates; visually validate each replacement.",
+    "No text content changed; dash in Core–tail allocation and middle dot in Update memory are typographic equivalents of original."
+  ]
+}

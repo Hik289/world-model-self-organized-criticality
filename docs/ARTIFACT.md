@@ -45,7 +45,10 @@ Main tracked entry points for paper-scale or benchmark-scale runs:
 
 ## Figure Assets
 
-- `assets/figures/figure1_ctmc_agent_loop.png`: CTMC agent loop (Figure 1).
+- `assets/figures/figure1_ctmc_agent_loop.svg`: CTMC agent loop (Figure 1), with visible text labels.
+- `assets/figures/figure1_ctmc_agent_loop.pdf`: Figure 1 with embedded fonts and selectable text.
+- `assets/figures/figure1_vector_text/`: label manifest and reproduction script.
+- `assets/figures/figure1_ctmc_agent_loop.png`: original Figure 1 artwork source. The PDF/SVG preserve the raster artwork; only the labels are replaced by text.
 - `assets/figures/figure2_ctmc_memory_audit.png`: memory audit and CTMC allocation (Figure 2).
 
 ## Data And Outputs
