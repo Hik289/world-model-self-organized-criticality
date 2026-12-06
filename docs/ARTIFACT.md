@@ -49,7 +49,10 @@ Main tracked entry points for paper-scale or benchmark-scale runs:
 - `assets/figures/figure1_ctmc_agent_loop.pdf`: Figure 1 with embedded fonts and selectable text.
 - `assets/figures/figure1_vector_text/`: label manifest and reproduction script.
 - `assets/figures/figure1_ctmc_agent_loop.png`: original Figure 1 artwork source. The PDF/SVG preserve the raster artwork; only the labels are replaced by text.
-- `assets/figures/figure2_ctmc_memory_audit.png`: memory audit and CTMC allocation (Figure 2).
+- `assets/figures/figure2_ctmc_memory_audit.svg`: memory audit and CTMC allocation (Figure 2), with visible text labels.
+- `assets/figures/figure2_ctmc_memory_audit.pdf`: Figure 2 with embedded fonts and selectable text.
+- `assets/figures/figure2_vector_text/`: label manifest and reproduction script.
+- `assets/figures/figure2_ctmc_memory_audit.png`: original Figure 2 artwork source. The PDF/SVG preserve the raster artwork; only the labels are replaced by text.
 
 ## Data And Outputs
 

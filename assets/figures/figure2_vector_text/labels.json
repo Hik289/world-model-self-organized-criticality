@@ -1,0 +1,2711 @@
+{
+  "width": 1882,
+  "height": 836,
+  "coordinate_system": "top-left pixel coordinates",
+  "items": [
+    {
+      "id": "f2_00",
+      "text": "Collect and audit memory traces",
+      "bbox": [
+        37.8,
+        10,
+        509.3,
+        54.5
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        8,
+        10,
+        60
+      ],
+      "runs": [
+        {
+          "text": "Collect and audit memory traces",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        35,
+        10,
+        513,
+        48
+      ]
+    },
+    {
+      "id": "f2_01",
+      "text": "Driving policies (inputs)",
+      "bbox": [
+        35.6,
+        76,
+        268.1,
+        104
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        17,
+        18,
+        70
+      ],
+      "runs": [
+        {
+          "text": "Driving policies (inputs)",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_02",
+      "text": "Interact & retrieve",
+      "bbox": [
+        361.1,
+        71,
+        579.9,
+        96
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        7,
+        11,
+        90
+      ],
+      "runs": [
+        {
+          "text": "Interact & retrieve",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_03",
+      "text": "Action a_t",
+      "bbox": [
+        497.1,
+        115.5,
+        569.8,
+        137.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        39,
+        41,
+        68
+      ],
+      "runs": [
+        {
+          "text": "Action ",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "a",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        }
+      ],
+      "erase_bbox": [
+        495,
+        114,
+        572,
+        137
+      ],
+      "latex": "Action $a_t$"
+    },
+    {
+      "id": "f2_04",
+      "text": "Random walk",
+      "bbox": [
+        123.1,
+        144.6,
+        259.9,
+        169.6
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        11,
+        16,
+        156
+      ],
+      "runs": [
+        {
+          "text": "Random walk",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_05",
+      "text": "(baseline)",
+      "bbox": [
+        153.2,
+        174.8,
+        235.2,
+        194
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        26,
+        34,
+        64
+      ],
+      "runs": [
+        {
+          "text": "(baseline)",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_06",
+      "text": "Agent",
+      "bbox": [
+        391.2,
+        207.6,
+        443.1,
+        229.5
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        28,
+        30,
+        81
+      ],
+      "runs": [
+        {
+          "text": "Agent",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_07",
+      "text": "Observation",
+      "bbox": [
+        489.6,
+        191,
+        577.2,
+        207.9
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        27,
+        28,
+        30
+      ],
+      "runs": [
+        {
+          "text": "Observation",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_08",
+      "text": "next state s_(t+1)",
+      "bbox": [
+        478.4,
+        210.8,
+        591.2,
+        230.8
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        37,
+        40,
+        42
+      ],
+      "runs": [
+        {
+          "text": "next state ",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "s",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t+1",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        }
+      ],
+      "erase_bbox": [
+        477,
+        209,
+        591,
+        232
+      ],
+      "latex": "next state $s_{t+1}$"
+    },
+    {
+      "id": "f2_09",
+      "text": "Environment",
+      "bbox": [
+        599,
+        207.2,
+        697.6,
+        227.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        24,
+        27,
+        83
+      ],
+      "runs": [
+        {
+          "text": "Environment",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        596,
+        209,
+        701,
+        229
+      ]
+    },
+    {
+      "id": "f2_10",
+      "text": "Semantic",
+      "bbox": [
+        136.5,
+        285.8,
+        232.8,
+        312.5
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        9,
+        11,
+        12
+      ],
+      "runs": [
+        {
+          "text": "Semantic",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_11",
+      "text": "LLM policy",
+      "bbox": [
+        136.8,
+        314,
+        248.9,
+        342
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        14,
+        15,
+        16
+      ],
+      "runs": [
+        {
+          "text": "LLM policy",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_12",
+      "text": "(frozen model)",
+      "bbox": [
+        136.7,
+        343.9,
+        257.2,
+        369.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        35,
+        33,
+        33
+      ],
+      "runs": [
+        {
+          "text": "(frozen model)",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_13",
+      "text": "State-aware",
+      "bbox": [
+        355.6,
+        267.7,
+        456.8,
+        286.9
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        40,
+        43,
+        53
+      ],
+      "runs": [
+        {
+          "text": "State-aware",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_14",
+      "text": "top-k retrieval",
+      "bbox": [
+        355.6,
+        292.1,
+        465.1,
+        311.6
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        34,
+        33,
+        35
+      ],
+      "runs": [
+        {
+          "text": "top-",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "k",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": " retrieval",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "latex": "top-$k$ retrieval"
+    },
+    {
+      "id": "f2_15",
+      "text": "Access",
+      "bbox": [
+        738.6,
+        232.2,
+        793.3,
+        248.6
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        30,
+        31,
+        32
+      ],
+      "runs": [
+        {
+          "text": "Access",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        738,
+        230,
+        793,
+        251
+      ]
+    },
+    {
+      "id": "f2_17",
+      "text": "and update",
+      "bbox": [
+        626.4,
+        278.5,
+        708.5,
+        297.9
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        46,
+        48,
+        112
+      ],
+      "runs": [
+        {
+          "text": "and update",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_18",
+      "text": "memory",
+      "bbox": [
+        623.7,
+        303.3,
+        686.6,
+        319.6
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        54,
+        56,
+        113
+      ],
+      "runs": [
+        {
+          "text": "memory",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_19",
+      "text": "Finite memory",
+      "bbox": [
+        467.3,
+        358,
+        605,
+        384.3
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        17,
+        18,
+        73
+      ],
+      "runs": [
+        {
+          "text": "Finite memory",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        465,
+        358,
+        607,
+        382
+      ]
+    },
+    {
+      "id": "f2_20",
+      "text": "(states, actions, transitions, metadata)",
+      "bbox": [
+        388.4,
+        382,
+        686.6,
+        402
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        32,
+        32,
+        78
+      ],
+      "runs": [
+        {
+          "text": "(states, actions, transitions, metadata)",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        387,
+        382,
+        690,
+        403
+      ]
+    },
+    {
+      "id": "f2_21",
+      "text": "Memory",
+      "bbox": [
+        543.9,
+        427.1,
+        618.5,
+        449.7
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        26,
+        25,
+        101
+      ],
+      "runs": [
+        {
+          "text": "Memory",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        545,
+        427,
+        621,
+        447
+      ]
+    },
+    {
+      "id": "f2_22",
+      "text": "candidates",
+      "bbox": [
+        547,
+        445.1,
+        640.1,
+        464.7
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        14,
+        16,
+        96
+      ],
+      "runs": [
+        {
+          "text": "candidates",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        546,
+        447,
+        642,
+        467
+      ]
+    },
+    {
+      "id": "f2_23",
+      "text": "Use concentration for memory control",
+      "bbox": [
+        38.3,
+        483.6,
+        571.7,
+        519.1
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        8,
+        11,
+        73
+      ],
+      "runs": [
+        {
+          "text": "Use concentration for memory control",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        36,
+        480,
+        578,
+        517
+      ]
+    },
+    {
+      "id": "f2_24",
+      "text": "Memory candidates",
+      "bbox": [
+        46.1,
+        550.8,
+        249.3,
+        583.5
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        13,
+        13,
+        60
+      ],
+      "runs": [
+        {
+          "text": "Memory candidates",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_25",
+      "text": "(input from above)",
+      "bbox": [
+        43.8,
+        579,
+        227,
+        607
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        16,
+        15,
+        52
+      ],
+      "runs": [
+        {
+          "text": "(input from above)",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_26",
+      "text": "Candidates from",
+      "bbox": [
+        131.3,
+        622.9,
+        276.3,
+        645
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        31,
+        30,
+        62
+      ],
+      "runs": [
+        {
+          "text": "Candidates from",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_27",
+      "text": "finite memory",
+      "bbox": [
+        127.9,
+        645.9,
+        257.8,
+        671.5
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        27,
+        28,
+        59
+      ],
+      "runs": [
+        {
+          "text": "finite memory",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_28",
+      "text": "• States, actions, transitions",
+      "bbox": [
+        131.3,
+        683,
+        322.8,
+        702.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        52,
+        52,
+        115
+      ],
+      "runs": [
+        {
+          "text": "• States, actions, transitions",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_29",
+      "text": "• Metadata",
+      "bbox": [
+        131.1,
+        706.6,
+        216.4,
+        725.8
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        43,
+        42,
+        109
+      ],
+      "runs": [
+        {
+          "text": "• Metadata",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_30",
+      "text": "Retrieve & rank",
+      "bbox": [
+        374.8,
+        540.9,
+        541.6,
+        566
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        11,
+        14,
+        70
+      ],
+      "runs": [
+        {
+          "text": "Retrieve & rank",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_31",
+      "text": "(s_1, a_1, ...)",
+      "bbox": [
+        547.1,
+        592.8,
+        634.6,
+        612
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        40,
+        45,
+        108
+      ],
+      "runs": [
+        {
+          "text": "(",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "s",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "1",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "a",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "1",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", …)",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        547,
+        590,
+        635,
+        613
+      ],
+      "latex": "$(s_1,a_1,\\ldots)$"
+    },
+    {
+      "id": "f2_32",
+      "text": "(s_2, a_2, ...)",
+      "bbox": [
+        549.8,
+        633.8,
+        634.6,
+        653
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        41,
+        47,
+        103
+      ],
+      "runs": [
+        {
+          "text": "(",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "s",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "2",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "a",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "2",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", …)",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        548,
+        630,
+        635,
+        655
+      ],
+      "latex": "$(s_2,a_2,\\ldots)$"
+    },
+    {
+      "id": "f2_33",
+      "text": "(s_3, a_3, ...)",
+      "bbox": [
+        547.1,
+        672,
+        634.6,
+        691.2
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        47,
+        50,
+        101
+      ],
+      "runs": [
+        {
+          "text": "(",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "s",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "3",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "a",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "3",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", …)",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        547,
+        670,
+        635,
+        695
+      ],
+      "latex": "$(s_3,a_3,\\ldots)$"
+    },
+    {
+      "id": "f2_34",
+      "text": "State-aware retrieval and",
+      "bbox": [
+        404.8,
+        734.9,
+        610,
+        754
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        39,
+        41,
+        94
+      ],
+      "runs": [
+        {
+          "text": "State-aware retrieval and",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_35",
+      "text": "rank by priority",
+      "bbox": [
+        440.2,
+        758.5,
+        571.9,
+        785.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        40,
+        41,
+        92
+      ],
+      "runs": [
+        {
+          "text": "rank by priority",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_36",
+      "text": "Record traces",
+      "bbox": [
+        812.4,
+        73.8,
+        976.6,
+        101.1
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        8,
+        10,
+        91
+      ],
+      "runs": [
+        {
+          "text": "Record traces",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_37",
+      "text": "Memory-access traces",
+      "bbox": [
+        872.6,
+        114.7,
+        1055.9,
+        137
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        29,
+        30,
+        88
+      ],
+      "runs": [
+        {
+          "text": "Memory-access traces",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_38",
+      "text": "(chronological records)",
+      "bbox": [
+        869.9,
+        136.6,
+        1055.9,
+        158.5
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        30,
+        31,
+        83
+      ],
+      "runs": [
+        {
+          "text": "(chronological records)",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_39",
+      "text": "Conservative tail audit",
+      "bbox": [
+        1195.4,
+        73.8,
+        1438.9,
+        101.1
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        9,
+        11,
+        55
+      ],
+      "runs": [
+        {
+          "text": "Conservative tail audit",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_40",
+      "text": "(s_t, a_t, m_i)",
+      "bbox": [
+        808.8,
+        245.6,
+        886.9,
+        270.2
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        54,
+        56,
+        120
+      ],
+      "runs": [
+        {
+          "text": "(",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "s",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "a",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "m",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "i",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ")",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        807,
+        245,
+        887,
+        268
+      ],
+      "latex": "$(s_t,a_t,m_i)$"
+    },
+    {
+      "id": "f2_42",
+      "text": "• Retrieved memory id",
+      "bbox": [
+        840,
+        298,
+        1018,
+        320
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        42,
+        41,
+        94
+      ],
+      "runs": [
+        {
+          "text": "• Retrieved memory id",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        838,
+        297,
+        1021,
+        323
+      ]
+    },
+    {
+      "id": "f2_43",
+      "text": "• Query state and action",
+      "bbox": [
+        842.5,
+        325,
+        1036.7,
+        347
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        34,
+        35,
+        91
+      ],
+      "runs": [
+        {
+          "text": "• Query state and action",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_44",
+      "text": "• Timestamp (sequence)",
+      "bbox": [
+        840,
+        350,
+        1037,
+        375
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        26,
+        26,
+        85
+      ],
+      "runs": [
+        {
+          "text": "• Timestamp (sequence)",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        838,
+        349,
+        1040,
+        377
+      ]
+    },
+    {
+      "id": "f2_45",
+      "text": "• Fit candidate tails",
+      "bbox": [
+        1211.8,
+        270,
+        1384.1,
+        295.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        36,
+        36,
+        37
+      ],
+      "runs": [
+        {
+          "text": "• Fit candidate tails",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_46",
+      "text": "• Bootstrap fit",
+      "bbox": [
+        1214.3,
+        298.5,
+        1343.4,
+        324.1
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        37,
+        37,
+        39
+      ],
+      "runs": [
+        {
+          "text": "• Bootstrap fit",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_47",
+      "text": "• Compare likelihoods",
+      "bbox": [
+        1211.8,
+        327.8,
+        1408.8,
+        355.2
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        33,
+        30,
+        32
+      ],
+      "runs": [
+        {
+          "text": "• Compare likelihoods",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_48",
+      "text": "Empirical compatibility (audit outputs)",
+      "bbox": [
+        1490.8,
+        62.8,
+        1843.7,
+        90.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        15,
+        14,
+        47
+      ],
+      "runs": [
+        {
+          "text": "Empirical compatibility (audit outputs)",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_49",
+      "text": "Random walk",
+      "bbox": [
+        1583.8,
+        122.9,
+        1712.4,
+        145
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        14,
+        23,
+        174
+      ],
+      "runs": [
+        {
+          "text": "Random walk",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_50",
+      "text": "• Log-normal-compatible",
+      "bbox": [
+        1583.8,
+        158,
+        1794.5,
+        180.3
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        21,
+        22,
+        38
+      ],
+      "runs": [
+        {
+          "text": "• Log-normal-compatible",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_51",
+      "text": "• Retrieval artifact",
+      "bbox": [
+        1583.8,
+        183,
+        1739.8,
+        202.2
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        35,
+        40,
+        56
+      ],
+      "runs": [
+        {
+          "text": "• Retrieval artifact",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_52",
+      "text": "Semantic LLM policy",
+      "bbox": [
+        1583.2,
+        254.6,
+        1789.6,
+        288.6
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        12,
+        14,
+        24
+      ],
+      "runs": [
+        {
+          "text": "Semantic LLM policy",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_53",
+      "text": "• Truncated-power-law-compatible",
+      "bbox": [
+        1583.8,
+        289.6,
+        1841,
+        309
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        41,
+        41,
+        47
+      ],
+      "runs": [
+        {
+          "text": "• Truncated-power-law-compatible",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_54",
+      "text": "• Core–tail concentration",
+      "bbox": [
+        1583.8,
+        316.9,
+        1797.2,
+        333.3
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        31,
+        31,
+        33
+      ],
+      "runs": [
+        {
+          "text": "• Core–tail concentration",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_55",
+      "text": "CTMC allocation",
+      "bbox": [
+        702.6,
+        540.2,
+        886.6,
+        570.9
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        7,
+        8,
+        60
+      ],
+      "runs": [
+        {
+          "text": "CTMC allocation",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_56",
+      "text": "Rank-based budget allocation",
+      "bbox": [
+        703,
+        590,
+        954.7,
+        615
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        33,
+        35,
+        82
+      ],
+      "runs": [
+        {
+          "text": "Rank-based budget allocation",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        700,
+        588,
+        957,
+        614
+      ]
+    },
+    {
+      "id": "f2_57",
+      "text": "ω_t(r;τ) ∝ r^(−τ)",
+      "bbox": [
+        733,
+        622,
+        919,
+        663
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        32,
+        31,
+        79
+      ],
+      "runs": [
+        {
+          "text": "ω",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": "(",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "r",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "; ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "τ",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": ") ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "∝",
+          "face": "Math",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": " r",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "−τ",
+          "face": "Italic",
+          "size": 0.64,
+          "dy": 0.45
+        }
+      ],
+      "erase_bbox": [
+        733,
+        622,
+        919,
+        663
+      ],
+      "latex": "$b(r;\\tau)\\propto r^{-\\tau}$",
+      "ink_threshold": 120
+    },
+    {
+      "id": "f2_58",
+      "text": "τ controls concentration",
+      "bbox": [
+        730.4,
+        683,
+        927.3,
+        699.4
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        28,
+        27,
+        29
+      ],
+      "runs": [
+        {
+          "text": "τ",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": " controls concentration",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        728,
+        681,
+        930,
+        703
+      ],
+      "latex": "$\\tau$ controls concentration"
+    },
+    {
+      "id": "f2_59",
+      "text": "dispersed",
+      "bbox": [
+        697.5,
+        753.7,
+        768.7,
+        770.7
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        43,
+        43,
+        45
+      ],
+      "runs": [
+        {
+          "text": "dispersed",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_60",
+      "text": "concentrated",
+      "bbox": [
+        864.4,
+        754,
+        962.9,
+        770.4
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        38,
+        39,
+        42
+      ],
+      "runs": [
+        {
+          "text": "concentrated",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_61",
+      "text": "Motivates CTMC (evidence for controller design)",
+      "bbox": [
+        1140,
+        444,
+        1549,
+        466
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        247,
+        73,
+        4
+      ],
+      "runs": [
+        {
+          "text": "Motivates CTMC (evidence for controller design)",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1139,
+        442,
+        1550,
+        468
+      ]
+    },
+    {
+      "id": "f2_62",
+      "text": "Compact core (high priority)",
+      "bbox": [
+        1034,
+        535,
+        1285.7,
+        560.1
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        18,
+        30,
+        148
+      ],
+      "runs": [
+        {
+          "text": "Compact core (high priority)",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_63",
+      "text": "Retain a small set of top-ranked memories",
+      "bbox": [
+        1036.5,
+        612.1,
+        1318.8,
+        636.4
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        28,
+        39,
+        121
+      ],
+      "runs": [
+        {
+          "text": "Retain a small set of top-ranked memories",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1034,
+        612,
+        1320,
+        639
+      ]
+    },
+    {
+      "id": "f2_64",
+      "text": "Summarized tail (low priority)",
+      "bbox": [
+        1034,
+        666.6,
+        1293.9,
+        691.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        22,
+        24,
+        41
+      ],
+      "runs": [
+        {
+          "text": "Summarized tail (low priority)",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_65",
+      "text": "Compress low-priority memories into a summary",
+      "bbox": [
+        1023.1,
+        756.8,
+        1332.2,
+        776
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        47,
+        47,
+        53
+      ],
+      "runs": [
+        {
+          "text": "Compress low-priority memories into a summary",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1021,
+        754,
+        1333,
+        779
+      ]
+    },
+    {
+      "id": "f2_66",
+      "text": "Core + tail prompt",
+      "bbox": [
+        1411.5,
+        538,
+        1605.7,
+        566
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        13,
+        15,
+        88
+      ],
+      "runs": [
+        {
+          "text": "Core + tail prompt",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_67",
+      "text": "Core memory hints",
+      "bbox": [
+        1447.1,
+        584.7,
+        1597.5,
+        607
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        16,
+        27,
+        188
+      ],
+      "runs": [
+        {
+          "text": "Core memory hints",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_68",
+      "text": "Tail summary",
+      "bbox": [
+        1446.7,
+        666.9,
+        1554.1,
+        684.9
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        24,
+        23,
+        25
+      ],
+      "runs": [
+        {
+          "text": "Tail summary",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_69",
+      "text": "Combined prompt for agent",
+      "bbox": [
+        1411.5,
+        743,
+        1627.6,
+        765
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        39,
+        39,
+        123
+      ],
+      "runs": [
+        {
+          "text": "Combined prompt for agent",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_70",
+      "text": "Agent context",
+      "bbox": [
+        1701.4,
+        540.5,
+        1852,
+        568.7
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        10,
+        14,
+        66
+      ],
+      "runs": [
+        {
+          "text": "Agent context",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_71",
+      "text": "(output)",
+      "bbox": [
+        1734.3,
+        565.5,
+        1816.3,
+        590.1
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        24,
+        26,
+        57
+      ],
+      "runs": [
+        {
+          "text": "(output)",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_72",
+      "text": "Frozen LLM",
+      "bbox": [
+        1728.8,
+        715.8,
+        1824.6,
+        732.2
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        39,
+        41,
+        73
+      ],
+      "runs": [
+        {
+          "text": "Frozen LLM",
+          "face": "NarrowBold",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_73",
+      "text": "(agent with memory)",
+      "bbox": [
+        1706.9,
+        737.6,
+        1849.2,
+        760
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        44,
+        46,
+        105
+      ],
+      "runs": [
+        {
+          "text": "(agent with memory)",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "f2_16_store",
+      "text": "Store transition",
+      "bbox": [
+        625,
+        255,
+        727,
+        276
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        48,
+        48,
+        109
+      ],
+      "runs": [
+        {
+          "text": "Store transition",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        624,
+        254,
+        728,
+        278
+      ]
+    },
+    {
+      "id": "f2_16_counts",
+      "text": "counts",
+      "bbox": [
+        738,
+        254,
+        792,
+        274
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        32,
+        32,
+        33
+      ],
+      "runs": [
+        {
+          "text": "counts",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        738,
+        253,
+        793,
+        275
+      ]
+    },
+    {
+      "id": "f2_trace_tuple_2",
+      "text": "(s_t, a_t, m_i)",
+      "bbox": [
+        902,
+        246,
+        983,
+        268
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        43,
+        45,
+        122
+      ],
+      "runs": [
+        {
+          "text": "(",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "s",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "a",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "m",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "i",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ")",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        902,
+        246,
+        983,
+        268
+      ],
+      "latex": "$(s_t,a_t,m_i)$"
+    },
+    {
+      "id": "f2_trace_tuple_3",
+      "text": "(s_t, a_t, m_i)",
+      "bbox": [
+        995,
+        246,
+        1077,
+        268
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        54,
+        56,
+        123
+      ],
+      "runs": [
+        {
+          "text": "(",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "s",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "a",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "t",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ", ",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "m",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        },
+        {
+          "text": "i",
+          "face": "Italic",
+          "size": 0.65,
+          "dy": -0.21
+        },
+        {
+          "text": ")",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        995,
+        246,
+        1077,
+        268
+      ],
+      "latex": "$(s_t,a_t,m_i)$"
+    },
+    {
+      "id": "f2_rank_1",
+      "text": "1",
+      "bbox": [
+        512,
+        591,
+        527,
+        614
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        255,
+        255,
+        255
+      ],
+      "runs": [
+        {
+          "text": "1",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        510,
+        589,
+        532,
+        616
+      ],
+      "light_text": true
+    },
+    {
+      "id": "f2_rank_2",
+      "text": "2",
+      "bbox": [
+        512,
+        632,
+        527,
+        654
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        9,
+        12,
+        22
+      ],
+      "runs": [
+        {
+          "text": "2",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        510,
+        630,
+        532,
+        656
+      ]
+    },
+    {
+      "id": "f2_rank_3",
+      "text": "3",
+      "bbox": [
+        512,
+        671,
+        527,
+        693
+      ],
+      "font_style": "bold condensed sans",
+      "representative_rgb_quantized": [
+        8,
+        13,
+        20
+      ],
+      "runs": [
+        {
+          "text": "3",
+          "face": "Bold",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        510,
+        669,
+        532,
+        696
+      ]
+    },
+    {
+      "id": "f2_trace_ellipsis",
+      "text": "…",
+      "bbox": [
+        1092,
+        207,
+        1115,
+        223
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        11,
+        14,
+        99
+      ],
+      "runs": [
+        {
+          "text": "…",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1090,
+        206,
+        1118,
+        225
+      ]
+    },
+    {
+      "id": "f2_retrieval_ellipsis",
+      "text": "⋮",
+      "bbox": [
+        575,
+        710,
+        586,
+        731
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        23,
+        24,
+        29
+      ],
+      "runs": [
+        {
+          "text": "⋮",
+          "face": "Math",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        573,
+        708,
+        588,
+        733
+      ]
+    },
+    {
+      "id": "f2_core_ellipsis",
+      "text": "…",
+      "bbox": [
+        1253,
+        583,
+        1276,
+        600
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        20,
+        22,
+        101
+      ],
+      "runs": [
+        {
+          "text": "…",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1251,
+        582,
+        1278,
+        602
+      ]
+    },
+    {
+      "id": "f2_tail_ellipsis",
+      "text": "…",
+      "bbox": [
+        1194,
+        713,
+        1215,
+        732
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        46,
+        47,
+        80
+      ],
+      "runs": [
+        {
+          "text": "…",
+          "face": "Roman",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1192,
+        712,
+        1218,
+        734
+      ]
+    },
+    {
+      "id": "f2_tau_slider",
+      "text": "τ",
+      "bbox": [
+        820,
+        706,
+        837,
+        723
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        29,
+        29,
+        32
+      ],
+      "runs": [
+        {
+          "text": "τ",
+          "face": "Italic",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        819,
+        705,
+        838,
+        723
+      ],
+      "latex": "$\\tau$"
+    },
+    {
+      "id": "f2_core_bullet_1",
+      "text": "• ...",
+      "bbox": [
+        1445,
+        610,
+        1490,
+        628
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        17,
+        36,
+        214
+      ],
+      "runs": [
+        {
+          "text": "• ...",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1445,
+        610,
+        1490,
+        628
+      ]
+    },
+    {
+      "id": "f2_core_bullet_2",
+      "text": "• ...",
+      "bbox": [
+        1445,
+        632,
+        1490,
+        649
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        7,
+        27,
+        200
+      ],
+      "runs": [
+        {
+          "text": "• ...",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1445,
+        632,
+        1490,
+        649
+      ]
+    },
+    {
+      "id": "f2_tail_bullet",
+      "text": "• ...",
+      "bbox": [
+        1445,
+        693,
+        1490,
+        712
+      ],
+      "font_style": "regular condensed sans",
+      "representative_rgb_quantized": [
+        23,
+        23,
+        44
+      ],
+      "runs": [
+        {
+          "text": "• ...",
+          "face": "Narrow",
+          "size": 1,
+          "dy": 0
+        }
+      ],
+      "erase_bbox": [
+        1445,
+        693,
+        1490,
+        712
+      ]
+    }
+  ],
+  "notes": [
+    "Preserve CTWM exactly in allocation heading and motivation label; source still uses this legacy name.",
+    "Local source formula is b(r;tau) proportional to r^(-tau), not omega_t.",
+    "GitHub originalPNG has three variant labels: CTMC allocation, Motivates CTMC, omega_t(r;tau) proportional to r^(-tau). Root must preserve each source independently.",
+    "Variant IDs: f2_55 allocation heading, f2_61 motivation label, f2_57 formula.",
+    "OCR falsely merged Store transition with counts across x730 panel edge. Split f2_16_store/f2_16_counts.",
+    "f2_15 Access and f2_16_counts end before purple frame x794; do not erase that frame.",
+    "Top title banner lower boundary around y51; erase f2_00 only above48. Lower control banner lower boundary around y521; erase f2_23 only above517.",
+    "White rank1 digit is light_text; do not erase blue badge outside glyphmask.",
+    "Die pips, robotfaces, documenticon lines, finite-memorynodes, auditmagnifier plus/curve, and arrows are artwork, not text.",
+    "Motivationlabel does not contain bullet or trailingdash; these OCR artifacts belong to dashedorange connector and must remain.",
+    "Corememoryhints has two separate blue bullet/ellipsislines; tailsummary has one blackbullet/ellipsisline.",
+    "Second QA: f2_09 mask starts209 to protect planetbottom203–206; f2_19 starts358 to protect cylinderthrough357; f2_56 stops614 to preserve formulaoutlinebeginning615."
+  ]
+}
