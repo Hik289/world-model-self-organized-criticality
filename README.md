@@ -1,4 +1,8 @@
+<div align="center">
+
 # Heavy-Tailed Memory Traces in Long-Horizon Language Agents
+
+**Xinyuan Song · Zekun Cai**
 
 <p align="center">
   <a href="https://arxiv.org/abs/2610.00010"><img src="https://img.shields.io/badge/arXiv-2610.00010-b31b1b.svg" alt="arXiv:2610.00010"></a>
@@ -6,49 +10,65 @@
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB.svg" alt="Python 3.10+"></a>
 </p>
 
-Official code for **Heavy-Tailed Memory Traces in Long-Horizon Language Agents**.
+<p align="center">
+  <a href="#-key-contributions"><b>Key Contributions</b></a> &nbsp;·&nbsp;
+  <a href="#-paper-figures"><b>Paper Figures</b></a> &nbsp;·&nbsp;
+  <a href="#-quick-start"><b>Quick Start</b></a> &nbsp;·&nbsp;
+  <a href="#-reproduction-scripts"><b>Reproduction Scripts</b></a> &nbsp;·&nbsp;
+  <a href="#-citation"><b>Citation</b></a>
+</p>
 
-**Xinyuan Song · Zekun Cai**
+</div>
+
+Official code for **Heavy-Tailed Memory Traces in Long-Horizon Language Agents**.
 
 This repository studies heavy-tailed memory usage in long-horizon language agents. Repeated retrieval produces policy-dependent concentration: random-walk traces are primarily log-normal-compatible, while semantic LLM policies produce the strongest truncated-power-law-compatible traces. Core–Tail Memory Controller (CTMC) uses a single rank exponent `tau` to allocate a finite prompt budget between individual core records and a summarized tail, without retraining the base model.
 
-## At A Glance
+## 📌 At A Glance
 
 | Artifact review question | Entry point |
-| --- | --- |
-| Research question | How is memory usage concentrated across stored information, and can that concentration guide finite-budget allocation? |
-| Core method | The project studies random-walk, LLM-policy, retriever, and Core–Tail Memory Controller regimes under controlled comparisons. |
-| Included artifacts | Figures, retrieval ladders, reproduction scripts, expected artifacts, and key reported results. |
-| Fast validation | `python scripts/run_random_walk_scaling.py --out_dir results/quick --graph_types scale_free --n_nodes 100 --seeds 42 --n_steps 1000` |
-| Paper-scale reproduction | Random-walk, LLM-policy, CTMC, tau sweep, topology control, seed CI, replay, and ALFWorld scripts. |
+| :-- | :-- |
+| **Research question** | How is memory usage concentrated across stored information, and can that concentration guide finite-budget allocation? |
+| **Core method** | The project studies random-walk, LLM-policy, retriever, and Core–Tail Memory Controller regimes under controlled comparisons. |
+| **Included artifacts** | Figures, retrieval ladders, reproduction scripts, expected artifacts, and key reported results. |
+| **Fast validation** | `python scripts/run_random_walk_scaling.py --out_dir results/quick --graph_types scale_free --n_nodes 100 --seeds 42 --n_steps 1000` |
+| **Paper-scale reproduction** | Random-walk, LLM-policy, CTMC, tau sweep, topology control, seed CI, replay, and ALFWorld scripts. |
 
-## Key Contributions
+## ✨ Key Contributions
 
-- Synthetic graph-world generator for controlled topology, scale, and payload semantics.
-- LLM-policy walker experiments with an OpenAI-compatible chat-completions API.
-- Memory baselines including full history, sliding window, flat retrieval, frequency cache, recency cache, hierarchical summary, graph memory, and CTMC.
-- Distribution-analysis artifacts for log-normal, power-law, truncated power-law, and temporal PSD checks.
-- ALFWorld external-validity script for task-level token and tail-retrieval behavior.
+- **Synthetic graph-world generator** for controlled topology, scale, and payload semantics.
+- **LLM-policy walker experiments** with an OpenAI-compatible chat-completions API.
+- **Memory baselines** including full history, sliding window, flat retrieval, frequency cache, recency cache, hierarchical summary, graph memory, and CTMC.
+- **Distribution-analysis artifacts** for log-normal, power-law, truncated power-law, and temporal PSD checks.
+- **ALFWorld external-validity script** for task-level token and tail-retrieval behavior.
 
-## Paper Figures
+## 🎨 Paper Figures
 
 <p align="center">
   <img src="assets/figures/figure1_ctmc_agent_loop.svg" alt="Core–Tail Memory Controller agent loop" width="100%">
 </p>
 
-**Figure 1. CTMC agent loop.** Retrieve and rank candidates from structured memory, allocate context between individual core records and a summarized tail, and serialize the context for a frozen LLM. Next-state predictions are evaluated before the new transition is written back to memory. The loop records state-prediction error, retrieval counts, and API prompt tokens.
+<div align="center">
 
-[Figure 1: selectable-text PDF](assets/figures/figure1_ctmc_agent_loop.pdf) · [SVG](assets/figures/figure1_ctmc_agent_loop.svg)
+<sub>**Figure 1. CTMC agent loop.** Retrieve and rank candidates from structured memory, allocate context between individual core records and a summarized tail, and serialize the context for a frozen LLM. Next-state predictions are evaluated before the new transition is written back to memory. The loop records state-prediction error, retrieval counts, and API prompt tokens.</sub>
+
+<sub>[Figure 1: selectable-text PDF](assets/figures/figure1_ctmc_agent_loop.pdf) · [SVG](assets/figures/figure1_ctmc_agent_loop.svg)</sub>
+
+</div>
 
 <p align="center">
   <img src="assets/figures/figure2_ctmc_memory_audit.svg" alt="Memory audit and CTMC allocation pipeline" width="100%">
 </p>
 
-**Figure 2. Memory audit and CTMC allocation pipeline.** Memory-access traces from random-walk and semantic LLM policies are audited for tail-family compatibility. The observed concentration motivates CTMC: retrieve and rank candidates, allocate the prompt budget according to `ω_t(r; τ) ∝ r^(−τ)`, and combine a compact core with summarized lower-priority evidence.
+<div align="center">
 
-[Figure 2: selectable-text PDF](assets/figures/figure2_ctmc_memory_audit.pdf) · [SVG](assets/figures/figure2_ctmc_memory_audit.svg)
+<sub>**Figure 2. Memory audit and CTMC allocation pipeline.** Memory-access traces from random-walk and semantic LLM policies are audited for tail-family compatibility. The observed concentration motivates CTMC: retrieve and rank candidates, allocate the prompt budget according to `ω_t(r; τ) ∝ r^(−τ)`, and combine a compact core with summarized lower-priority evidence.</sub>
 
-## Repository Structure
+<sub>[Figure 2: selectable-text PDF](assets/figures/figure2_ctmc_memory_audit.pdf) · [SVG](assets/figures/figure2_ctmc_memory_audit.svg)</sub>
+
+</div>
+
+## 📁 Repository Structure
 
 ```text
 world-model-self-organized-criticality/
@@ -76,7 +96,7 @@ world-model-self-organized-criticality/
 └── LICENSE
 ```
 
-## Installation
+## 💻 Installation
 
 ```bash
 git clone https://github.com/Hik289/world-model-self-organized-criticality.git
@@ -93,7 +113,7 @@ For ALFWorld:
 pip install -e ".[alfworld]"
 ```
 
-## API Configuration
+## 🔑 API Configuration
 
 LLM-based scripts use an OpenAI-compatible chat-completions endpoint. For the
 OpenAI API, set:
@@ -113,7 +133,7 @@ mkdir -p .secrets
 printf '%s\n' "your-api-key" > .secrets/llm.key
 ```
 
-## Quick Start
+## 🚀 Quick Start
 
 Run a CPU-only random-walk scaling smoke test:
 
@@ -161,10 +181,10 @@ python scripts/run_tau_sweep.py \
   --out_dir results/tau_sweep
 ```
 
-## Reproduction Scripts
+## 🧪 Reproduction Scripts
 
 | Script | Purpose |
-|---|---|
+| :-- | :-- |
 | `scripts/run_random_walk_scaling.py` | Random-walk graph scaling across topologies, sizes, and seeds. |
 | `scripts/run_llm_policy.py` | Replace random walk with LLM semantic policy on the same graph-world setup. |
 | `scripts/run_method_comparison.py` | Compare standard memory baselines under true prompt concatenation. |
@@ -176,7 +196,7 @@ python scripts/run_tau_sweep.py \
 | `scripts/run_sanity.py` | Run the API-backed five-state end-to-end pipeline check. |
 | `scripts/run_alfworld.py` | External-validity run on ALFWorld tasks. |
 
-## Expected Artifacts
+## 📤 Expected Artifacts
 
 Each run writes JSON/JSONL artifacts under the requested `--out_dir`, typically:
 
@@ -187,28 +207,28 @@ Each run writes JSON/JSONL artifacts under the requested `--out_dir`, typically:
 - `*_actions.jsonl`: Per-step LLM policy action log.
 - `*_meta.json`: summary statistics, token accounting, and distribution-fit fields.
 
-## Key Results Reported in the Paper
+## 📊 Key Results Reported in the Paper
 
 | Result | Summary |
-|---|---|
-| Random-walk access | Log-normal better explains random-walk memory access across controlled graph scales. |
-| LLM-policy access | Semantically driven action choice yields truncated-power-law-compatible memory access. |
-| CTMC efficiency | CTMC reduces prompt tokens and tail-state prediction error while preserving synthetic state and transition coverage. |
-| Tau control | Increasing `tau` concentrates the rank-based allocation toward the core; lower-priority evidence remains represented by a tail summary. |
-| Cross-benchmark efficiency | The paper reports prompt-token savings on ALFWorld and a 24.48% reduction on LongMemEval with aggregate accuracy parity. |
+| :-- | :-- |
+| **Random-walk access** | Log-normal better explains random-walk memory access across controlled graph scales. |
+| **LLM-policy access** | Semantically driven action choice yields truncated-power-law-compatible memory access. |
+| **CTMC efficiency** | CTMC reduces prompt tokens and tail-state prediction error while preserving synthetic state and transition coverage. |
+| **Tau control** | Increasing `tau` concentrates the rank-based allocation toward the core; lower-priority evidence remains represented by a tail summary. |
+| **Cross-benchmark efficiency** | The paper reports prompt-token savings on ALFWorld and a 24.48% reduction on LongMemEval with aggregate accuracy parity. |
 
-## Artifact Notes
+## 📦 Artifact Notes
 
 Reproduction notes are in [docs/ARTIFACT.md](docs/ARTIFACT.md): environment files, smoke checks, data boundaries, and paper-scale entry points.
 
-## Reproducibility Notes
+## 🔁 Reproducibility Notes
 
 - **Release.** Source code, configuration files, and runnable entry points are tracked here.
 - **Runs.** Start with the smoke or quick-start commands before full grids; record commit hash, Python version, model/backend identifiers, seeds, and command-line arguments.
 - **Data.** Large datasets, benchmark downloads, generated outputs, and API keys are not tracked. Use the data/configuration notes above to recreate or point to local copies.
 - **Reporting.** Keep raw run folders fixed for paper-scale runs and regenerate tables or figures from logged artifacts with the listed scripts.
 
-## Citation
+## 📝 Citation
 
 ```bibtex
 @misc{song2026heavytailedmemorytraces,
@@ -223,6 +243,6 @@ Reproduction notes are in [docs/ARTIFACT.md](docs/ARTIFACT.md): environment file
 }
 ```
 
-## License
+## 📜 License
 
 This project is released under the MIT License. See [LICENSE](LICENSE).
